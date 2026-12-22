@@ -1,0 +1,20 @@
+# macOS 元数据
+.DS_Store
+._*
+__MACOSX/
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# 备份与临时文件
+*.bak
+*.backup
+oldConfig.plist
+config.plist.bak
+*.zip
+*.7z
+*.rar
+
+# 日志
+*.log
+opencore-*.txt
